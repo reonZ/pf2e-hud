@@ -6,3 +6,4 @@ scripts/
 *.code-workspace
 release.mjs
 ignore.txt
+package-lock.json
