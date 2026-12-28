@@ -101,6 +101,10 @@
         "slots": {
           "name": "Dodatkowe miejsca na skróty",
           "hint": "Liczba dodatkowych skrótów, które można dodać do HUD."
+        },
+        "tokenAvatar": {
+          "name": "Awatar żetonu BN",
+          "hint": "Jeśli nie ustawiono awatara BN, używaj tekstury prototypu żetonu zamiast wizerunku aktora."
         }
       },
       "sidebar": {
@@ -189,6 +193,10 @@
     "avatar-editor": {
       "title": "Edytuj awatar - {name}",
       "cancel": "Anuluj",
+      "clear": {
+        "label": "Wyczyść",
+        "tooltip": "Przywróć awatar z karty aktora"
+      },
       "color": {
         "background": "Kolor tła",
         "enabled": "Włącz kolor tła"
@@ -204,6 +212,9 @@
       }
     },
     "dialogs": {
+      "alliance": {
+        "title": "Zmień sojusz – {name}"
+      },
       "alternates": {
         "dc": "Klasa Trudności",
         "drag": "Przeciągnij, aby utworzyć skrót",
@@ -480,6 +491,7 @@
     },
     "spellcasting": {
       "charges": "Ładunki",
+      "server": "Serwer zaklęć",
       "staff": "Kostur"
     },
     "tooltip": {
