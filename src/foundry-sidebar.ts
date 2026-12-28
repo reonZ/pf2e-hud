@@ -35,6 +35,7 @@ class FoundrySidebarPF2eNotHUD extends FakePF2eHUD<SidebarSettings> {
                 scope: "user",
                 onChange: (value: boolean) => {
                     document.getElementById("sidebar")?.classList.toggle("pf2e-hud-noFormat", value);
+                    document.body.classList.toggle("pf2e-hud-noFormat", value);
                 },
             },
         ];
@@ -55,6 +56,7 @@ class FoundrySidebarPF2eNotHUD extends FakePF2eHUD<SidebarSettings> {
 
         if (this.settings.noFormat) {
             document.getElementById("sidebar")?.classList.add("pf2e-hud-noFormat");
+            document.body.classList.add("pf2e-hud-noFormat");
         }
     }
 
